@@ -1,0 +1,483 @@
+[
+  {
+    "numero": 1,
+    "region": "Isla del Compuesto (Joseph)",
+    "capitulo": 0,
+    "descripcion": "El Ayudante del Sheriff acompaña a las autoridades para arrestar a Joseph Seed en su compuesto.",
+    "personaje": "Joseph Seed",
+    "tipo": "Historia",
+    "dificultad": "Fácil",
+    "duracion_min": 15,
+    "requisitos": [],
+    "desbloquea": [
+      2
+    ],
+    "recompensas": {
+      "xp": 0,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "The Warrant"
+  },
+  {
+    "numero": 2,
+    "region": "Isla del Compuesto (Joseph)",
+    "capitulo": 0,
+    "descripcion": "El intento de arresto de Joseph Seed desata el caos y separa al Ayudante de sus compañeros.",
+    "personaje": "Joseph Seed",
+    "tipo": "Historia",
+    "dificultad": "Media",
+    "duracion_min": 15,
+    "requisitos": [
+      1
+    ],
+    "desbloquea": [
+      3
+    ],
+    "recompensas": {
+      "xp": 0,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "Sins of the Father"
+  },
+  {
+    "numero": 3,
+    "region": "Valle Holland (John)",
+    "capitulo": 1,
+    "descripcion": "El Ayudante ayuda a liberar el pueblo de Fall's End del control de la secta.",
+    "personaje": "Mary May Fairgrave",
+    "tipo": "Historia",
+    "dificultad": "Media",
+    "duracion_min": 16,
+    "requisitos": [
+      2
+    ],
+    "desbloquea": [
+      4
+    ],
+    "recompensas": {
+      "xp": 0,
+      "dinero": 500,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "Fall's End"
+  },
+  {
+    "numero": 4,
+    "region": "Valle Holland (John)",
+    "capitulo": 1,
+    "descripcion": "El Ayudante ayuda a Mary May a recuperar el camión familiar armado, el Widowmaker.",
+    "personaje": "Mary May Fairgrave",
+    "tipo": "Historia",
+    "dificultad": "Media",
+    "duracion_min": 14,
+    "requisitos": [
+      3
+    ],
+    "desbloquea": [
+      5
+    ],
+    "recompensas": {
+      "xp": 0,
+      "dinero": 500,
+      "armas": [
+        "Widowmaker (vehículo)"
+      ],
+      "habilidades": []
+    },
+    "nombre": "The Widowmaker"
+  },
+  {
+    "numero": 5,
+    "region": "Valle Holland (John)",
+    "capitulo": 1,
+    "descripcion": "El Ayudante rescata a Boomer, un perro que se convierte en compañero fiel.",
+    "personaje": "Boomer",
+    "tipo": "Historia",
+    "dificultad": "Fácil",
+    "duracion_min": 10,
+    "requisitos": [
+      4
+    ],
+    "desbloquea": [
+      6
+    ],
+    "recompensas": {
+      "xp": 0,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": [
+        "Compañero: Boomer"
+      ]
+    },
+    "nombre": "Man's Best Friend"
+  },
+  {
+    "numero": 6,
+    "region": "Valle Holland (John)",
+    "capitulo": 1,
+    "descripcion": "El Ayudante interrumpe una operación de bautismo forzado de la secta en el río.",
+    "personaje": "John Seed",
+    "tipo": "Historia",
+    "dificultad": "Media",
+    "duracion_min": 14,
+    "requisitos": [
+      5
+    ],
+    "desbloquea": [
+      7
+    ],
+    "recompensas": {
+      "xp": 0,
+      "dinero": 500,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "Jumping Ship"
+  },
+  {
+    "numero": 7,
+    "region": "Valle Holland (John)",
+    "capitulo": 2,
+    "descripcion": "El Ayudante ayuda a la francotiradora Grace Armstrong a defender su posición de la secta.",
+    "personaje": "Grace Armstrong",
+    "tipo": "Historia",
+    "dificultad": "Media",
+    "duracion_min": 14,
+    "requisitos": [
+      6
+    ],
+    "desbloquea": [
+      8
+    ],
+    "recompensas": {
+      "xp": 0,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": [
+        "Compañera: Grace Armstrong"
+      ]
+    },
+    "nombre": "Grace Under Fire"
+  },
+  {
+    "numero": 8,
+    "region": "Valle Holland (John)",
+    "capitulo": 2,
+    "descripcion": "El Ayudante rescata a residentes retenidos en una de las propiedades del culto.",
+    "personaje": "John Seed",
+    "tipo": "Historia",
+    "dificultad": "Media",
+    "duracion_min": 14,
+    "requisitos": [
+      7
+    ],
+    "desbloquea": [
+      9
+    ],
+    "recompensas": {
+      "xp": 0,
+      "dinero": 500,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "Good Samaritan"
+  },
+  {
+    "numero": 9,
+    "region": "Valle Holland (John)",
+    "capitulo": 2,
+    "descripcion": "El Ayudante se enfrenta directamente a las fuerzas de John Seed en Holland Valley.",
+    "personaje": "John Seed",
+    "tipo": "Historia",
+    "dificultad": "Difícil",
+    "duracion_min": 16,
+    "requisitos": [
+      8
+    ],
+    "desbloquea": [
+      10
+    ],
+    "recompensas": {
+      "xp": 0,
+      "dinero": 500,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "No Means No"
+  },
+  {
+    "numero": 10,
+    "region": "Valle Holland (John)",
+    "capitulo": 3,
+    "descripcion": "El Ayudante ataca la Iglesia del Cordero de Dios, bastión principal de John Seed.",
+    "personaje": "John Seed",
+    "tipo": "Historia",
+    "dificultad": "Difícil",
+    "duracion_min": 18,
+    "requisitos": [
+      9
+    ],
+    "desbloquea": [
+      11
+    ],
+    "recompensas": {
+      "xp": 0,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "The Atonement"
+  },
+  {
+    "numero": 11,
+    "region": "Valle Holland (John)",
+    "capitulo": 3,
+    "descripcion": "El Ayudante avanza hacia el enfrentamiento final con John Seed.",
+    "personaje": "John Seed",
+    "tipo": "Historia",
+    "dificultad": "Difícil",
+    "duracion_min": 18,
+    "requisitos": [
+      10
+    ],
+    "desbloquea": [
+      12
+    ],
+    "recompensas": {
+      "xp": 0,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "Wrath"
+  },
+  {
+    "numero": 12,
+    "region": "Valle Holland (John)",
+    "capitulo": 3,
+    "descripcion": "Enfrentamiento final contra John Seed en su búnker.",
+    "personaje": "John Seed",
+    "tipo": "Historia",
+    "dificultad": "Difícil",
+    "duracion_min": 20,
+    "requisitos": [
+      11
+    ],
+    "desbloquea": [],
+    "recompensas": {
+      "xp": 0,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "The Quality of Mercy"
+  },
+  {
+    "numero": 13,
+    "region": "Montañas Whitetail (Jacob)",
+    "capitulo": 1,
+    "descripcion": "El Ayudante escapa de la instalación de condicionamiento de Jacob Seed.",
+    "personaje": "Jacob Seed",
+    "tipo": "Historia",
+    "dificultad": "Media",
+    "duracion_min": 14,
+    "requisitos": [
+      2
+    ],
+    "desbloquea": [
+      14
+    ],
+    "recompensas": {
+      "xp": 0,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "Only You"
+  },
+  {
+    "numero": 14,
+    "region": "Montañas Whitetail (Jacob)",
+    "capitulo": 2,
+    "descripcion": "El Ayudante se une a la resistencia veterana liderada por Tammy Reid contra Jacob Seed.",
+    "personaje": "Tammy Reid",
+    "tipo": "Historia",
+    "dificultad": "Media",
+    "duracion_min": 16,
+    "requisitos": [
+      13
+    ],
+    "desbloquea": [
+      15
+    ],
+    "recompensas": {
+      "xp": 0,
+      "dinero": 500,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "Casualties of War"
+  },
+  {
+    "numero": 15,
+    "region": "Montañas Whitetail (Jacob)",
+    "capitulo": 3,
+    "descripcion": "El Ayudante es capturado nuevamente por Jacob Seed para otra prueba de condicionamiento.",
+    "personaje": "Jacob Seed",
+    "tipo": "Historia",
+    "dificultad": "Difícil",
+    "duracion_min": 16,
+    "requisitos": [
+      14
+    ],
+    "desbloquea": [
+      16
+    ],
+    "recompensas": {
+      "xp": 0,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "The Lesson"
+  },
+  {
+    "numero": 16,
+    "region": "Montañas Whitetail (Jacob)",
+    "capitulo": 3,
+    "descripcion": "Enfrentamiento final contra Jacob Seed en su búnker de entrenamiento.",
+    "personaje": "Jacob Seed",
+    "tipo": "Historia",
+    "dificultad": "Difícil",
+    "duracion_min": 20,
+    "requisitos": [
+      15
+    ],
+    "desbloquea": [],
+    "recompensas": {
+      "xp": 0,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "Ambush the Ambush / Final Judgment"
+  },
+  {
+    "numero": 17,
+    "region": "Río Henbane (Faith)",
+    "capitulo": 1,
+    "descripcion": "El Ayudante investiga los efectos de la droga Bliss usada por Faith Seed.",
+    "personaje": "Faith Seed",
+    "tipo": "Historia",
+    "dificultad": "Media",
+    "duracion_min": 14,
+    "requisitos": [
+      2
+    ],
+    "desbloquea": [
+      18
+    ],
+    "recompensas": {
+      "xp": 0,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "Clinical Study"
+  },
+  {
+    "numero": 18,
+    "region": "Río Henbane (Faith)",
+    "capitulo": 2,
+    "descripcion": "El Ayudante se adentra en los Jardines del Edén bajo los efectos del Bliss.",
+    "personaje": "Faith Seed",
+    "tipo": "Historia",
+    "dificultad": "Media",
+    "duracion_min": 16,
+    "requisitos": [
+      17
+    ],
+    "desbloquea": [
+      19
+    ],
+    "recompensas": {
+      "xp": 0,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "A Leap of Faith"
+  },
+  {
+    "numero": 19,
+    "region": "Río Henbane (Faith)",
+    "capitulo": 3,
+    "descripcion": "El Ayudante confronta a Faith Seed en su santuario del Bliss.",
+    "personaje": "Faith Seed",
+    "tipo": "Historia",
+    "dificultad": "Difícil",
+    "duracion_min": 18,
+    "requisitos": [
+      18
+    ],
+    "desbloquea": [
+      20
+    ],
+    "recompensas": {
+      "xp": 0,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "Paradise Lost"
+  },
+  {
+    "numero": 20,
+    "region": "Río Henbane (Faith)",
+    "capitulo": 3,
+    "descripcion": "Enfrentamiento final contra Faith Seed en los Jardines del Edén.",
+    "personaje": "Faith Seed",
+    "tipo": "Historia",
+    "dificultad": "Difícil",
+    "duracion_min": 18,
+    "requisitos": [
+      19
+    ],
+    "desbloquea": [],
+    "recompensas": {
+      "xp": 0,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "Walk the Path"
+  },
+  {
+    "numero": 21,
+    "region": "Isla del Compuesto (Joseph)",
+    "capitulo": 4,
+    "descripcion": "Misión final: el Ayudante regresa al compuesto para el enfrentamiento definitivo con Joseph Seed.",
+    "personaje": "Joseph Seed",
+    "tipo": "Historia",
+    "dificultad": "Difícil",
+    "duracion_min": 20,
+    "requisitos": [
+      12,
+      16,
+      20
+    ],
+    "desbloquea": [],
+    "recompensas": {
+      "xp": 0,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "Where It All Began"
+  }
+]

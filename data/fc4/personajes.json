@@ -1,0 +1,12 @@
+[
+  {"id":"ajay-ghale","nombre":"Ajay Ghale","region":"Todo Kyrat","tipo":"Protagonista","estado":"Vivo","bio":"Joven kyrati-americano que regresa a Kyrat para esparcir las cenizas de su madre y termina involucrado en la guerra civil contra Pagan Min."},
+  {"id":"pagan-min","nombre":"Pagan Min","region":"Palacio Real","tipo":"Antagonista principal","estado":"Ambiguo","bio":"Rey autoproclamado de Kyrat, tan carismático como cruel. Conoció al padre de Ajay y guarda secretos sobre su pasado."},
+  {"id":"amita","nombre":"Amita","region":"Valle Kyra","tipo":"Aliada / Líder del Sendero Dorado","estado":"Vivo","bio":"Colíder del Sendero Dorado que aboga por modernizar Kyrat y dejar atrás las tradiciones que considera un lastre."},
+  {"id":"sabal","nombre":"Sabal","region":"Valle Kyra","tipo":"Aliado / Líder del Sendero Dorado","estado":"Vivo","bio":"Colíder del Sendero Dorado profundamente religioso, defiende las tradiciones y la fe de Kyrat."},
+  {"id":"yuma-lau","nombre":"Yuma Lau","region":"Kyrat Norte","tipo":"Antagonista","estado":"Muerto","bio":"Comandante despiadada del Ejército Real, antigua amante de Pagan Min, que controla el norte de Kyrat."},
+  {"id":"de-pleur","nombre":"Paul \"De Pleur\" Harmon","region":"Kyrat Central","tipo":"Antagonista","estado":"Muerto","bio":"Sádico oficial del Ejército Real encargado de la producción de opio y la tortura de prisioneros."},
+  {"id":"bhadra","nombre":"Bhadra Adhikari","region":"Kyrat Central","tipo":"Aliada","estado":"Vivo","bio":"Joven que conoció al padre de Ajay y guarda información clave sobre su pasado como líder del Sendero Dorado."},
+  {"id":"willis-huntley-fc4","nombre":"Willis Huntley","region":"Kyrat Central","tipo":"Aliado","estado":"Vivo","bio":"Agente encubierto estadounidense que ayuda a Ajay con información e inteligencia."},
+  {"id":"longinus","nombre":"Longinus","region":"Valle Kyra","tipo":"Aliado","estado":"Vivo","bio":"Excéntrico químico y ex-agricultor que se une al Sendero Dorado y ofrece misiones secundarias."},
+  {"id":"mohan-ghale","nombre":"Mohan Ghale","region":"Todo Kyrat (pasado)","tipo":"Personaje histórico","estado":"Muerto","bio":"Padre de Ajay y fundador original del Sendero Dorado, su verdadero legado se revela a lo largo de la historia."}
+]

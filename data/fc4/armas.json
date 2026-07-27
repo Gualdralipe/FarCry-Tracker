@@ -1,0 +1,9 @@
+[
+  {"id":"machete-fc4","nombre":"Machete","tipo":"Cuerpo a cuerpo","danio":3,"precision":null,"cadencia":null,"precio":0,"desbloqueo":"Disponible desde el inicio del juego."},
+  {"id":"khukuri","nombre":"Khukuri","tipo":"Cuerpo a cuerpo","danio":3,"precision":null,"cadencia":null,"precio":0,"desbloqueo":"Cuchillo tradicional nepalí, obtenido al inicio del prólogo."},
+  {"id":"mg-42","nombre":"MG 42","tipo":"Ametralladora","danio":4,"precision":2,"cadencia":5,"precio":5000,"desbloqueo":"Comprable en tiendas del Sendero Dorado."},
+  {"id":"z93","nombre":"Z93","tipo":"Rifle de asalto","danio":3,"precision":4,"cadencia":4,"precio":2200,"desbloqueo":"Comprable tras liberar las primeras torres de campana."},
+  {"id":"m79","nombre":"M79","tipo":"Lanzagranadas","danio":5,"precision":2,"cadencia":1,"precio":6000,"desbloqueo":"Comprable en armerías avanzadas."},
+  {"id":"arco-compuesto-fc4","nombre":"Arco compuesto","tipo":"Arco","danio":4,"precision":4,"cadencia":1,"precio":3000,"desbloqueo":"Comprable en tiendas tras completar misiones iniciales."},
+  {"id":"repeater-pistol","nombre":"Pistola Repeater","tipo":"Pistola","danio":3,"precision":3,"cadencia":3,"precio":900,"desbloqueo":"Disponible en tiendas desde el comienzo."}
+]

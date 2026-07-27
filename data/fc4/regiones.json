@@ -1,0 +1,5 @@
+[
+  {"id":"valle-kyra","nombre":"Valle Kyra","descripcion":"Región sur de Kyrat, primer territorio explorado por Ajay tras escapar del palacio de Pagan Min.","facciones":["Sendero Dorado","Ejército Real"]},
+  {"id":"kyrat-central","nombre":"Kyrat Central","descripcion":"Región montañosa central, con templos, monasterios y el territorio de De Pleur.","facciones":["Sendero Dorado","Ejército Real"]},
+  {"id":"kyrat-norte","nombre":"Kyrat Norte","descripcion":"Región nevada y montañosa controlada por la comandante Yuma Lau.","facciones":["Sendero Dorado","Ejército Real de Yuma"]}
+]

@@ -1,0 +1,4 @@
+[
+  {"id":"isla-norte","nombre":"Isla Norte","descripcion":"Territorio controlado por los piratas de Vaas Montenegro. Incluye el poblado Rakyat de Amanaki y el templo de Citra.","facciones":["Piratas de Vaas","Rakyat"]},
+  {"id":"isla-sur","nombre":"Isla Sur","descripcion":"Territorio controlado por Hoyt Volker y sus privateers, dedicado al tráfico de personas y drogas.","facciones":["Privateers de Hoyt","Rakyat del sur"]}
+]

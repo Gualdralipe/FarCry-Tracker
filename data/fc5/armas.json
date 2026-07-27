@@ -1,0 +1,9 @@
+[
+  {"id":"machete-fc5","nombre":"Machete","tipo":"Cuerpo a cuerpo","danio":3,"precision":null,"cadencia":null,"precio":0,"desbloqueo":"Disponible desde el inicio del juego."},
+  {"id":"1911","nombre":"M1911","tipo":"Pistola","danio":3,"precision":3,"cadencia":2,"precio":0,"desbloqueo":"Arma inicial del Ayudante del Sheriff."},
+  {"id":"ak-m","nombre":"AK-M","tipo":"Rifle de asalto","danio":4,"precision":3,"cadencia":4,"precio":1500,"desbloqueo":"Comprable en tiendas desde el inicio del juego."},
+  {"id":"recurve-bow-fc5","nombre":"Arco recurvo","tipo":"Arco","danio":3,"precision":4,"cadencia":1,"precio":0,"desbloqueo":"Disponible desde el comienzo tras completar el prólogo."},
+  {"id":"spas-12-fc5","nombre":"SPAS-12","tipo":"Escopeta","danio":5,"precision":2,"cadencia":2,"precio":2000,"desbloqueo":"Comprable en armerías del condado."},
+  {"id":"mg42-fc5","nombre":"MG 42","tipo":"Ametralladora","danio":5,"precision":2,"cadencia":5,"precio":6000,"desbloqueo":"Comprable en tiendas avanzadas."},
+  {"id":"sniper-fc5","nombre":"Rifle .308 Carbon","tipo":"Rifle de francotirador","danio":5,"precision":5,"cadencia":1,"precio":7000,"desbloqueo":"Comprable tras avanzar en la historia."}
+]

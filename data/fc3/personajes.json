@@ -1,0 +1,12 @@
+[
+  {"id":"jason-brody","nombre":"Jason Brody","region":"Isla Norte y Sur","tipo":"Protagonista","estado":"Vivo","bio":"Joven estadounidense de vacaciones en las Islas Rook con sus amigos hasta que son capturados por piratas liderados por Vaas. Se convierte progresivamente en un guerrero Rakyat."},
+  {"id":"vaas-montenegro","nombre":"Vaas Montenegro","region":"Isla Norte","tipo":"Antagonista","estado":"Muerto","bio":"Líder impredecible y violento de los piratas que capturan a Jason y sus amigos al inicio de la historia. Antiguo Rakyat exiliado por Citra."},
+  {"id":"citra-talugmai","nombre":"Citra Talugmai","region":"Templo Rakyat","tipo":"Aliada / Ambigua","estado":"Vivo (hasta el final)","bio":"Líder espiritual de los Rakyat y hermana de Vaas. Guía a Jason en su transformación en guerrero, aunque sus verdaderas intenciones son cuestionables."},
+  {"id":"dennis-rogers","nombre":"Dennis Rogers","region":"Isla Norte","tipo":"Aliado","estado":"Vivo","bio":"Guerrero Rakyat veterano que entrena a Jason en las artes de la supervivencia y el combate."},
+  {"id":"sam-becker","nombre":"Sam Becker","region":"Isla Sur","tipo":"Aliado","estado":"Vivo","bio":"Agente encubierto de la CIA infiltrado entre los hombres de Hoyt, ayuda a Jason en la segunda mitad del juego."},
+  {"id":"hoyt-volker","nombre":"Hoyt Volker","region":"Isla Sur","tipo":"Antagonista","estado":"Muerto","bio":"Despiadado traficante de esclavos y drogas que controla la Isla Sur."},
+  {"id":"willis-huntley","nombre":"Willis Huntley","region":"Isla Sur","tipo":"Aliado","estado":"Vivo","bio":"Agente de la CIA que recluta a Jason para obtener información sobre las operaciones de Hoyt."},
+  {"id":"daisy-lee","nombre":"Daisy Lee","region":"Isla Sur","tipo":"Aliada","estado":"Vivo","bio":"Amiga de Jason secuestrada junto al resto del grupo, retenida en la Isla Sur."},
+  {"id":"liza-snow","nombre":"Liza Snow","region":"Isla Norte","tipo":"Amiga","estado":"Vivo","bio":"Novia de Jason, secuestrada junto a él al inicio del juego."},
+  {"id":"grant-brody","nombre":"Grant Brody","region":"Isla Norte","tipo":"Hermano","estado":"Muerto","bio":"Hermano mayor de Jason, ayuda a escapar del campamento pirata al comienzo de la historia."}
+]

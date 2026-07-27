@@ -1,0 +1,7 @@
+[
+  {"id":"gyrocopter","nombre":"Autogiro (Gyrocopter)","categoria":"Aéreo","descripcion":"Pequeña aeronave de un asiento ideal para explorar las montañas de Kyrat.","ubicacion":"Plataformas de lanzamiento en zonas altas."},
+  {"id":"buggy-fc4","nombre":"Buggy todoterreno","categoria":"Terrestre","descripcion":"Vehículo ligero y rápido para desplazarse por los caminos de montaña.","ubicacion":"Carreteras y garajes del Sendero Dorado."},
+  {"id":"elefante","nombre":"Elefante montable","categoria":"Animal","descripcion":"Puede montarse para embestir enemigos y estructuras enemigas.","ubicacion":"Zonas salvajes de Kyrat."},
+  {"id":"grapple-hook","nombre":"Gancho de escalada","categoria":"Equipo de movilidad","descripcion":"Permite escalar acantilados y estructuras verticales rápidamente.","ubicacion":"Obtenido tempranamente en la historia principal."},
+  {"id":"lancha-fc4","nombre":"Lancha fluvial","categoria":"Acuático","descripcion":"Embarcación usada para moverse por los ríos y lagos de Kyrat.","ubicacion":"Muelles y orillas de lagos."}
+]

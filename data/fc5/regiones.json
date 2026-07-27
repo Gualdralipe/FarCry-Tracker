@@ -1,0 +1,6 @@
+[
+  {"id":"valle-holland","nombre":"Valle Holland","descripcion":"Territorio controlado por John Seed, con granjas, viñedos y el pueblo de Fall's End.","facciones":["Eden's Gate (John)","Resistencia local"]},
+  {"id":"montanas-whitetail","nombre":"Montañas Whitetail","descripcion":"Región montañosa controlada por el veterano militar Jacob Seed.","facciones":["Eden's Gate (Jacob)","Veteranos de la resistencia"]},
+  {"id":"rio-henbane","nombre":"Río Henbane","descripcion":"Región de pantanos y lagos controlada por Faith Seed y su droga Bliss.","facciones":["Eden's Gate (Faith)","Resistencia local"]},
+  {"id":"isla-compuesto","nombre":"Isla del Compuesto","descripcion":"Territorio personal de Joseph Seed, corazón espiritual del culto Eden's Gate.","facciones":["Eden's Gate (Joseph)"]}
+]

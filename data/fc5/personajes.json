@@ -1,0 +1,12 @@
+[
+  {"id":"deputy","nombre":"El Ayudante del Sheriff (Rook)","region":"Todo Hope County","tipo":"Protagonista","estado":"Vivo","bio":"Ayudante del Sheriff del condado de Hope, Montana, encargado de arrestar a Joseph Seed, lo que desata el conflicto abierto con el culto Eden's Gate."},
+  {"id":"joseph-seed","nombre":"Joseph Seed (El Padre)","region":"Isla del Compuesto","tipo":"Antagonista principal","estado":"Ambiguo","bio":"Líder carismático y fanático del culto Eden's Gate, convencido de estar cumpliendo una profecía apocalíptica."},
+  {"id":"john-seed","nombre":"John Seed","region":"Valle Holland","tipo":"Antagonista","estado":"Muerto","bio":"Hermano de Joseph, encargado de la 'confesión' de los reclutas del culto en Holland Valley."},
+  {"id":"jacob-seed","nombre":"Jacob Seed","region":"Montañas Whitetail","tipo":"Antagonista","estado":"Muerto","bio":"Hermano militar de Joseph, veterano que condiciona a sus enemigos mediante entrenamiento psicológico extremo."},
+  {"id":"faith-seed","nombre":"Faith Seed","region":"Río Henbane","tipo":"Antagonista","estado":"Muerto","bio":"Hermana adoptiva de los Seed, controla a los seguidores mediante la droga alucinógena Bliss."},
+  {"id":"dutch","nombre":"Dutch","region":"Isla de Dutch","tipo":"Aliado","estado":"Vivo","bio":"Veterano preparacionista que ayuda al Ayudante desde el inicio de la invasión del culto."},
+  {"id":"mary-may","nombre":"Mary May Fairgrave","region":"Valle Holland","tipo":"Aliada","estado":"Vivo","bio":"Dueña del bar de Fall's End y líder de la resistencia local contra el culto."},
+  {"id":"grace-armstrong","nombre":"Grace Armstrong","region":"Valle Holland","tipo":"Compañera","estado":"Vivo","bio":"Veterana francotiradora que se convierte en aliada de combate del Ayudante."},
+  {"id":"nick-rye","nombre":"Nick Rye","region":"Valle Holland","tipo":"Compañero","estado":"Vivo","bio":"Piloto local que ofrece apoyo aéreo contra las fuerzas del culto."},
+  {"id":"tammy-reid","nombre":"Tammy Reid","region":"Montañas Whitetail","tipo":"Aliada","estado":"Vivo","bio":"Veterana militar que lidera la resistencia en las Montañas Whitetail."}
+]

@@ -1,0 +1,7 @@
+[
+  {"id":"widowmaker","nombre":"Widowmaker","categoria":"Terrestre","descripcion":"Camioneta familiar artillada de Mary May, obtenida en la misión homónima.","ubicacion":"Valle Holland, tras completar 'El Widowmaker'."},
+  {"id":"avioneta-fc5","nombre":"Avioneta agrícola","categoria":"Aéreo","descripcion":"Pequeña aeronave usada para explorar y combatir desde el aire.","ubicacion":"Aeródromos y pistas de aterrizaje del condado."},
+  {"id":"helicoptero-fc5","nombre":"Helicóptero civil","categoria":"Aéreo","descripcion":"Vehículo aéreo versátil para desplazamientos rápidos por Hope County.","ubicacion":"Helipuertos marcados en el mapa."},
+  {"id":"bote-pesca","nombre":"Bote de pesca","categoria":"Acuático","descripcion":"Embarcación pequeña usada para pescar y moverse por los ríos y lagos.","ubicacion":"Muelles junto a masas de agua."},
+  {"id":"quad-fc5","nombre":"Quad (ATV)","categoria":"Terrestre","descripcion":"Vehículo todoterreno ágil ideal para caminos rurales y montañosos.","ubicacion":"Carreteras y granjas de Hope County."}
+]

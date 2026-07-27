@@ -1,0 +1,29 @@
+[
+  {
+    "id": "fc3",
+    "nombre": "Far Cry 3",
+    "anio": 2012,
+    "escenario": "Islas Rook",
+    "color": "#D72638",
+    "horasEstimadas": 25,
+    "disponible": true
+  },
+  {
+    "id": "fc4",
+    "nombre": "Far Cry 4",
+    "anio": 2014,
+    "escenario": "Kyrat",
+    "color": "#4DA3FF",
+    "horasEstimadas": 27,
+    "disponible": true
+  },
+  {
+    "id": "fc5",
+    "nombre": "Far Cry 5",
+    "anio": 2018,
+    "escenario": "Hope County, Montana",
+    "color": "#3DDC84",
+    "horasEstimadas": 30,
+    "disponible": true
+  }
+]

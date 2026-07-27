@@ -1,0 +1,9 @@
+[
+  {"id":"machete","nombre":"Machete","tipo":"Cuerpo a cuerpo","danio":3,"precision":null,"cadencia":null,"precio":0,"desbloqueo":"Disponible desde el inicio del juego."},
+  {"id":"revolver-45","nombre":"Revólver .45","tipo":"Pistola","danio":3,"precision":3,"cadencia":2,"precio":0,"desbloqueo":"Arma inicial obtenida al escapar del campamento pirata."},
+  {"id":"p226","nombre":"P226","tipo":"Pistola","danio":3,"precision":4,"cadencia":3,"precio":650,"desbloqueo":"Disponible en tiendas tras liberar el primer puesto."},
+  {"id":"ms16","nombre":"MS16","tipo":"Rifle de asalto","danio":3,"precision":3,"cadencia":4,"precio":2000,"desbloqueo":"Comprable en armerías tras avanzar en la historia."},
+  {"id":"spas-12","nombre":"SPAS-12","tipo":"Escopeta","danio":5,"precision":2,"cadencia":2,"precio":2500,"desbloqueo":"Comprable en tiendas de la Isla Sur."},
+  {"id":"amr","nombre":"AMR","tipo":"Rifle de francotirador","danio":5,"precision":5,"cadencia":1,"precio":8000,"desbloqueo":"Disponible al completar la Prueba del Puma Rakyat."},
+  {"id":"arco-recurvo","nombre":"Arco recurvo","tipo":"Arco","danio":3,"precision":4,"cadencia":1,"precio":0,"desbloqueo":"Obtenido durante la misión 'Cosechar la jungla'."}
+]

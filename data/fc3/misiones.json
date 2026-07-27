@@ -1,0 +1,907 @@
+[
+  {
+    "numero": 1,
+    "region": "Isla Norte",
+    "capitulo": 1,
+    "descripcion": "Jason y Grant intentan escapar del campamento de los piratas sin ser detectados.",
+    "personaje": "Grant Brody",
+    "tipo": "Historia",
+    "dificultad": "Fácil",
+    "duracion_min": 10,
+    "requisitos": [],
+    "desbloquea": [
+      2
+    ],
+    "recompensas": {
+      "xp": 100,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "Make A Break For It"
+  },
+  {
+    "numero": 2,
+    "region": "Isla Norte",
+    "capitulo": 1,
+    "descripcion": "Jason busca ayuda en el poblado de Amanaki tras escapar del campamento.",
+    "personaje": "Dennis Rogers",
+    "tipo": "Historia",
+    "dificultad": "Fácil",
+    "duracion_min": 8,
+    "requisitos": [
+      1
+    ],
+    "desbloquea": [
+      3
+    ],
+    "recompensas": {
+      "xp": 100,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": [
+        "Tatuaje Rakyat"
+      ]
+    },
+    "nombre": "Down in Amanaki Town"
+  },
+  {
+    "numero": 3,
+    "region": "Isla Norte",
+    "capitulo": 1,
+    "descripcion": "Dennis enseña a Jason a cazar y recolectar plantas para fabricar objetos.",
+    "personaje": "Dennis Rogers",
+    "tipo": "Historia",
+    "dificultad": "Fácil",
+    "duracion_min": 10,
+    "requisitos": [
+      2
+    ],
+    "desbloquea": [
+      4
+    ],
+    "recompensas": {
+      "xp": 100,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": [
+        "Elaboración básica"
+      ]
+    },
+    "nombre": "Harvest The Jungle"
+  },
+  {
+    "numero": 4,
+    "region": "Isla Norte",
+    "capitulo": 1,
+    "descripcion": "Jason ayuda a los Rakyat a liberar un puesto de los piratas.",
+    "personaje": "Dennis Rogers",
+    "tipo": "Historia",
+    "dificultad": "Media",
+    "duracion_min": 12,
+    "requisitos": [
+      3
+    ],
+    "desbloquea": [
+      5
+    ],
+    "recompensas": {
+      "xp": 150,
+      "dinero": 200,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "Secure The Outpost"
+  },
+  {
+    "numero": 5,
+    "region": "Isla Norte",
+    "capitulo": 1,
+    "descripcion": "Jason explora una cueva en busca de hongos especiales para Dennis.",
+    "personaje": "Dennis Rogers",
+    "tipo": "Historia",
+    "dificultad": "Media",
+    "duracion_min": 10,
+    "requisitos": [
+      4
+    ],
+    "desbloquea": [
+      6
+    ],
+    "recompensas": {
+      "xp": 100,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "Mushrooms In The Deep"
+  },
+  {
+    "numero": 6,
+    "region": "Isla Norte",
+    "capitulo": 1,
+    "descripcion": "Jason conoce a Citra y es guiado hacia el templo Rakyat.",
+    "personaje": "Citra Talugmai",
+    "tipo": "Historia",
+    "dificultad": "Media",
+    "duracion_min": 12,
+    "requisitos": [
+      5
+    ],
+    "desbloquea": [
+      7
+    ],
+    "recompensas": {
+      "xp": 150,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": [
+        "Tatuaje adicional"
+      ]
+    },
+    "nombre": "The Medusa's Call"
+  },
+  {
+    "numero": 7,
+    "region": "Isla Norte",
+    "capitulo": 1,
+    "descripcion": "Jason sabotea las operaciones de los piratas para debilitarlos.",
+    "personaje": "Dennis Rogers",
+    "tipo": "Historia",
+    "dificultad": "Media",
+    "duracion_min": 12,
+    "requisitos": [
+      6
+    ],
+    "desbloquea": [
+      8
+    ],
+    "recompensas": {
+      "xp": 150,
+      "dinero": 150,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "Playing the Spoiler"
+  },
+  {
+    "numero": 8,
+    "region": "Isla Norte",
+    "capitulo": 1,
+    "descripcion": "Jason se infiltra en una prisión pirata para rescatar a un aliado.",
+    "personaje": "Dennis Rogers",
+    "tipo": "Historia",
+    "dificultad": "Media",
+    "duracion_min": 15,
+    "requisitos": [
+      7
+    ],
+    "desbloquea": [
+      9
+    ],
+    "recompensas": {
+      "xp": 150,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "Prison Break-In"
+  },
+  {
+    "numero": 9,
+    "region": "Isla Norte",
+    "capitulo": 1,
+    "descripcion": "Jason investiga un hotel abandonado usado por los piratas.",
+    "personaje": "Vaas Montenegro",
+    "tipo": "Historia",
+    "dificultad": "Media",
+    "duracion_min": 12,
+    "requisitos": [
+      8
+    ],
+    "desbloquea": [
+      10
+    ],
+    "recompensas": {
+      "xp": 150,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "Island Port Hotel"
+  },
+  {
+    "numero": 10,
+    "region": "Isla Norte",
+    "capitulo": 1,
+    "descripcion": "Jason continúa debilitando el control de Vaas sobre la isla.",
+    "personaje": "Dennis Rogers",
+    "tipo": "Historia",
+    "dificultad": "Media",
+    "duracion_min": 10,
+    "requisitos": [
+      9
+    ],
+    "desbloquea": [
+      11
+    ],
+    "recompensas": {
+      "xp": 150,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "Keeping Busy"
+  },
+  {
+    "numero": 11,
+    "region": "Isla Norte",
+    "capitulo": 2,
+    "descripcion": "Jason es llevado ante Citra en el templo Rakyat para profundizar su vínculo con la tribu.",
+    "personaje": "Citra Talugmai",
+    "tipo": "Historia",
+    "dificultad": "Media",
+    "duracion_min": 10,
+    "requisitos": [
+      10
+    ],
+    "desbloquea": [
+      12
+    ],
+    "recompensas": {
+      "xp": 150,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": [
+        "Tatuaje Rakyat III"
+      ]
+    },
+    "nombre": "Meet Citra"
+  },
+  {
+    "numero": 12,
+    "region": "Isla Norte",
+    "capitulo": 2,
+    "descripcion": "Jason se adentra en territorio hostil para debilitar a los piratas de Vaas.",
+    "personaje": "Dennis Rogers",
+    "tipo": "Historia",
+    "dificultad": "Media",
+    "duracion_min": 12,
+    "requisitos": [
+      11
+    ],
+    "desbloquea": [
+      13
+    ],
+    "recompensas": {
+      "xp": 150,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "Bad Side of Town"
+  },
+  {
+    "numero": 13,
+    "region": "Isla Norte",
+    "capitulo": 2,
+    "descripcion": "Jason ataca directamente el campamento principal de Vaas.",
+    "personaje": "Vaas Montenegro",
+    "tipo": "Historia",
+    "dificultad": "Difícil",
+    "duracion_min": 18,
+    "requisitos": [
+      12
+    ],
+    "desbloquea": [
+      14
+    ],
+    "recompensas": {
+      "xp": 250,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "Kick the Hornet's Nest"
+  },
+  {
+    "numero": 14,
+    "region": "Isla Sur",
+    "capitulo": 2,
+    "descripcion": "Jason es capturado y conoce al despiadado traficante de esclavos Hoyt Volker.",
+    "personaje": "Hoyt Volker",
+    "tipo": "Historia",
+    "dificultad": "Media",
+    "duracion_min": 10,
+    "requisitos": [
+      13
+    ],
+    "desbloquea": [
+      15
+    ],
+    "recompensas": {
+      "xp": 150,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "A Man Named Hoyt"
+  },
+  {
+    "numero": 15,
+    "region": "Isla Sur",
+    "capitulo": 2,
+    "descripcion": "Jason intenta rescatar a Oliver de los hombres de Hoyt.",
+    "personaje": "Willis Huntley",
+    "tipo": "Historia",
+    "dificultad": "Media",
+    "duracion_min": 12,
+    "requisitos": [
+      14
+    ],
+    "desbloquea": [
+      16
+    ],
+    "recompensas": {
+      "xp": 150,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "Saving Oliver"
+  },
+  {
+    "numero": 16,
+    "region": "Isla Sur",
+    "capitulo": 2,
+    "descripcion": "Jason recupera información clave sobre las operaciones de Hoyt.",
+    "personaje": "Willis Huntley",
+    "tipo": "Historia",
+    "dificultad": "Media",
+    "duracion_min": 12,
+    "requisitos": [
+      15
+    ],
+    "desbloquea": [
+      17
+    ],
+    "recompensas": {
+      "xp": 150,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "Piece of the Past"
+  },
+  {
+    "numero": 17,
+    "region": "Isla Sur",
+    "capitulo": 2,
+    "descripcion": "Jason ataca los muelles usados por Hoyt para el tráfico de esclavos.",
+    "personaje": "Willis Huntley",
+    "tipo": "Historia",
+    "dificultad": "Media",
+    "duracion_min": 14,
+    "requisitos": [
+      16
+    ],
+    "desbloquea": [
+      18
+    ],
+    "recompensas": {
+      "xp": 150,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "Down In the Docks"
+  },
+  {
+    "numero": 18,
+    "region": "Isla Sur",
+    "capitulo": 2,
+    "descripcion": "Jason se infiltra en una mina controlada por los hombres de Hoyt.",
+    "personaje": "Willis Huntley",
+    "tipo": "Historia",
+    "dificultad": "Media",
+    "duracion_min": 14,
+    "requisitos": [
+      17
+    ],
+    "desbloquea": [
+      19
+    ],
+    "recompensas": {
+      "xp": 150,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "The Motherlode"
+  },
+  {
+    "numero": 19,
+    "region": "Isla Sur",
+    "capitulo": 2,
+    "descripcion": "Jason negocia con un contacto de Hoyt para obtener armamento.",
+    "personaje": "Willis Huntley",
+    "tipo": "Historia",
+    "dificultad": "Media",
+    "duracion_min": 10,
+    "requisitos": [
+      18
+    ],
+    "desbloquea": [
+      20
+    ],
+    "recompensas": {
+      "xp": 150,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "Lin Cong I Presume"
+  },
+  {
+    "numero": 20,
+    "region": "Isla Sur",
+    "capitulo": 2,
+    "descripcion": "Jason se reencuentra con Daisy y descubre nuevas amenazas.",
+    "personaje": "Daisy Lee",
+    "tipo": "Historia",
+    "dificultad": "Media",
+    "duracion_min": 10,
+    "requisitos": [
+      19
+    ],
+    "desbloquea": [
+      21
+    ],
+    "recompensas": {
+      "xp": 150,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "Unhappy Reunion"
+  },
+  {
+    "numero": 21,
+    "region": "Isla Sur",
+    "capitulo": 2,
+    "descripcion": "Jason recibe el cuchillo ceremonial Rakyat como símbolo de guerrero.",
+    "personaje": "Citra Talugmai",
+    "tipo": "Historia",
+    "dificultad": "Media",
+    "duracion_min": 10,
+    "requisitos": [
+      20
+    ],
+    "desbloquea": [
+      22
+    ],
+    "recompensas": {
+      "xp": 150,
+      "dinero": 0,
+      "armas": [
+        "Cuchillo Rakyat"
+      ],
+      "habilidades": []
+    },
+    "nombre": "This Knife Is For You"
+  },
+  {
+    "numero": 22,
+    "region": "Isla Sur",
+    "capitulo": 3,
+    "descripcion": "Jason y los Rakyat tienden una emboscada a un convoy de Hoyt.",
+    "personaje": "Dennis Rogers",
+    "tipo": "Historia",
+    "dificultad": "Media",
+    "duracion_min": 14,
+    "requisitos": [
+      21
+    ],
+    "desbloquea": [
+      23
+    ],
+    "recompensas": {
+      "xp": 200,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "Ambush"
+  },
+  {
+    "numero": 23,
+    "region": "Isla Sur",
+    "capitulo": 3,
+    "descripcion": "Jason rescata a guerreros Rakyat capturados por los piratas.",
+    "personaje": "Dennis Rogers",
+    "tipo": "Historia",
+    "dificultad": "Media",
+    "duracion_min": 12,
+    "requisitos": [
+      22
+    ],
+    "desbloquea": [
+      24
+    ],
+    "recompensas": {
+      "xp": 150,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "Warrior Rescue Service"
+  },
+  {
+    "numero": 24,
+    "region": "Isla Sur",
+    "capitulo": 3,
+    "descripcion": "Jason completa una nueva prueba impuesta por Citra.",
+    "personaje": "Citra Talugmai",
+    "tipo": "Historia",
+    "dificultad": "Media",
+    "duracion_min": 12,
+    "requisitos": [
+      23
+    ],
+    "desbloquea": [
+      25
+    ],
+    "recompensas": {
+      "xp": 150,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": [
+        "Tatuaje Rakyat IV"
+      ]
+    },
+    "nombre": "New Rite of Passage"
+  },
+  {
+    "numero": 25,
+    "region": "Isla Sur",
+    "capitulo": 3,
+    "descripcion": "Jason se venga de los hombres responsables de la muerte de un aliado.",
+    "personaje": "Dennis Rogers",
+    "tipo": "Historia",
+    "dificultad": "Difícil",
+    "duracion_min": 16,
+    "requisitos": [
+      24
+    ],
+    "desbloquea": [
+      26
+    ],
+    "recompensas": {
+      "xp": 200,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "Payback"
+  },
+  {
+    "numero": 26,
+    "region": "Templo Rakyat",
+    "capitulo": 3,
+    "descripcion": "Jason es sometido a un ritual con Citra que marca un punto de no retorno.",
+    "personaje": "Citra Talugmai",
+    "tipo": "Historia",
+    "dificultad": "Media",
+    "duracion_min": 10,
+    "requisitos": [
+      25
+    ],
+    "desbloquea": [
+      27
+    ],
+    "recompensas": {
+      "xp": 200,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "Citra's Favor"
+  },
+  {
+    "numero": 27,
+    "region": "Isla Sur",
+    "capitulo": 3,
+    "descripcion": "Jason organiza una vía de escape para sus amigos capturados.",
+    "personaje": "Sam Becker",
+    "tipo": "Historia",
+    "dificultad": "Media",
+    "duracion_min": 14,
+    "requisitos": [
+      26
+    ],
+    "desbloquea": [
+      28
+    ],
+    "recompensas": {
+      "xp": 150,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "Fly South"
+  },
+  {
+    "numero": 28,
+    "region": "Isla Sur",
+    "capitulo": 3,
+    "descripcion": "Jason y Sam intentan sacar a sus amigos de la isla sin ser vistos.",
+    "personaje": "Sam Becker",
+    "tipo": "Historia",
+    "dificultad": "Media",
+    "duracion_min": 14,
+    "requisitos": [
+      27
+    ],
+    "desbloquea": [
+      29
+    ],
+    "recompensas": {
+      "xp": 150,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "Three Blind Mice"
+  },
+  {
+    "numero": 29,
+    "region": "Isla Sur",
+    "capitulo": 3,
+    "descripcion": "Jason se hace pasar por otra persona para infiltrarse en territorio de Hoyt.",
+    "personaje": "Sam Becker",
+    "tipo": "Historia",
+    "dificultad": "Media",
+    "duracion_min": 14,
+    "requisitos": [
+      28
+    ],
+    "desbloquea": [
+      30
+    ],
+    "recompensas": {
+      "xp": 150,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "Doppelganger"
+  },
+  {
+    "numero": 30,
+    "region": "Isla Sur",
+    "capitulo": 3,
+    "descripcion": "Jason ataca un barco de tres niveles usado por Hoyt para el tráfico.",
+    "personaje": "Sam Becker",
+    "tipo": "Historia",
+    "dificultad": "Difícil",
+    "duracion_min": 16,
+    "requisitos": [
+      29
+    ],
+    "desbloquea": [
+      31
+    ],
+    "recompensas": {
+      "xp": 200,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "Triple Decker"
+  },
+  {
+    "numero": 31,
+    "region": "Isla Sur",
+    "capitulo": 3,
+    "descripcion": "Jason debe desactivar explosivos antes de que sea demasiado tarde.",
+    "personaje": "Sam Becker",
+    "tipo": "Historia",
+    "dificultad": "Difícil",
+    "duracion_min": 15,
+    "requisitos": [
+      30
+    ],
+    "desbloquea": [
+      32
+    ],
+    "recompensas": {
+      "xp": 200,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "Defusing the Situation"
+  },
+  {
+    "numero": 32,
+    "region": "Isla Sur",
+    "capitulo": 3,
+    "descripcion": "Jason se infiltra para obtener fotografías de una reunión clave de Hoyt.",
+    "personaje": "Sam Becker",
+    "tipo": "Historia",
+    "dificultad": "Difícil",
+    "duracion_min": 16,
+    "requisitos": [
+      31
+    ],
+    "desbloquea": [
+      33
+    ],
+    "recompensas": {
+      "xp": 200,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "Deepthroat"
+  },
+  {
+    "numero": 33,
+    "region": "Cuartel de Hoyt",
+    "capitulo": 4,
+    "descripcion": "Jason se infiltra en el cuartel general de Hoyt.",
+    "personaje": "Sam Becker",
+    "tipo": "Historia",
+    "dificultad": "Difícil",
+    "duracion_min": 18,
+    "requisitos": [
+      32
+    ],
+    "desbloquea": [
+      34
+    ],
+    "recompensas": {
+      "xp": 250,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "All In"
+  },
+  {
+    "numero": 34,
+    "region": "Cuartel de Hoyt",
+    "capitulo": 4,
+    "descripcion": "Jason ataca la refinería de opio de Hoyt.",
+    "personaje": "Sam Becker",
+    "tipo": "Historia",
+    "dificultad": "Difícil",
+    "duracion_min": 16,
+    "requisitos": [
+      33
+    ],
+    "desbloquea": [
+      35
+    ],
+    "recompensas": {
+      "xp": 200,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "Paint It Black"
+  },
+  {
+    "numero": 35,
+    "region": "Cuartel de Hoyt",
+    "capitulo": 4,
+    "descripcion": "Jason destruye la producción de opio y ataca a los hombres de Hoyt.",
+    "personaje": "Sam Becker",
+    "tipo": "Historia",
+    "dificultad": "Difícil",
+    "duracion_min": 16,
+    "requisitos": [
+      34
+    ],
+    "desbloquea": [
+      36
+    ],
+    "recompensas": {
+      "xp": 200,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "Black Gold"
+  },
+  {
+    "numero": 36,
+    "region": "Cuartel de Hoyt",
+    "capitulo": 4,
+    "descripcion": "Jason se infiltra en el casino privado de Hoyt.",
+    "personaje": "Sam Becker",
+    "tipo": "Historia",
+    "dificultad": "Media",
+    "duracion_min": 14,
+    "requisitos": [
+      35
+    ],
+    "desbloquea": [
+      37
+    ],
+    "recompensas": {
+      "xp": 150,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "Aced in the Hole"
+  },
+  {
+    "numero": 37,
+    "region": "Cuartel de Hoyt",
+    "capitulo": 4,
+    "descripcion": "Jason continúa su plan para acabar con Hoyt desde dentro.",
+    "personaje": "Sam Becker",
+    "tipo": "Historia",
+    "dificultad": "Difícil",
+    "duracion_min": 16,
+    "requisitos": [
+      36
+    ],
+    "desbloquea": [
+      38
+    ],
+    "recompensas": {
+      "xp": 200,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "Betting Against the House"
+  },
+  {
+    "numero": 38,
+    "region": "Cuartel de Hoyt",
+    "capitulo": 4,
+    "descripcion": "Jason enfrenta a Hoyt Volker cara a cara.",
+    "personaje": "Hoyt Volker",
+    "tipo": "Historia",
+    "dificultad": "Difícil",
+    "duracion_min": 18,
+    "requisitos": [
+      37
+    ],
+    "desbloquea": [
+      39
+    ],
+    "recompensas": {
+      "xp": 300,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "The Doctor Is Out"
+  },
+  {
+    "numero": 39,
+    "region": "Templo Rakyat",
+    "capitulo": 5,
+    "descripcion": "Jason debe elegir el destino final de la isla y de sus amigos.",
+    "personaje": "Citra Talugmai",
+    "tipo": "Historia",
+    "dificultad": "Difícil",
+    "duracion_min": 20,
+    "requisitos": [
+      38
+    ],
+    "desbloquea": [],
+    "recompensas": {
+      "xp": 500,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "Hard Choices"
+  }
+]

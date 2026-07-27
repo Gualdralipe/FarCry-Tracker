@@ -1,0 +1,765 @@
+[
+  {
+    "numero": 1,
+    "region": "Palacio de Pagan Min",
+    "capitulo": 1,
+    "descripcion": "Ajay Ghale llega a Kyrat y es recibido de forma inquietante por Pagan Min.",
+    "personaje": "Pagan Min",
+    "tipo": "Historia",
+    "dificultad": "Fácil",
+    "duracion_min": 15,
+    "requisitos": [],
+    "desbloquea": [
+      2
+    ],
+    "recompensas": {
+      "xp": 100,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "Prologue"
+  },
+  {
+    "numero": 2,
+    "region": "Valle Kyra",
+    "capitulo": 1,
+    "descripcion": "Ajay escapa del palacio y se une al Sendero Dorado, destruyendo propaganda del Ejército Real.",
+    "personaje": "Sabal",
+    "tipo": "Historia",
+    "dificultad": "Fácil",
+    "duracion_min": 12,
+    "requisitos": [
+      1
+    ],
+    "desbloquea": [
+      3
+    ],
+    "recompensas": {
+      "xp": 100,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "Propaganda Machine"
+  },
+  {
+    "numero": 3,
+    "region": "Valle Kyra",
+    "capitulo": 1,
+    "descripcion": "Ajay ayuda a liberar una base del Sendero Dorado tomada por el Ejército Real.",
+    "personaje": "Amita",
+    "tipo": "Historia",
+    "dificultad": "Media",
+    "duracion_min": 14,
+    "requisitos": [
+      2
+    ],
+    "desbloquea": [
+      4
+    ],
+    "recompensas": {
+      "xp": 150,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "The Wolves Den"
+  },
+  {
+    "numero": 4,
+    "region": "Valle Kyra",
+    "capitulo": 1,
+    "descripcion": "Ajay contraataca una ofensiva del Ejército Real contra el Sendero Dorado.",
+    "personaje": "Sabal",
+    "tipo": "Historia",
+    "dificultad": "Media",
+    "duracion_min": 14,
+    "requisitos": [
+      3
+    ],
+    "desbloquea": [
+      5
+    ],
+    "recompensas": {
+      "xp": 150,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "Return To Sender"
+  },
+  {
+    "numero": 5,
+    "region": "Valle Kyra",
+    "capitulo": 1,
+    "descripcion": "Ajay rescata rehenes retenidos por el Ejército Real.",
+    "personaje": "Amita",
+    "tipo": "Historia",
+    "dificultad": "Media",
+    "duracion_min": 14,
+    "requisitos": [
+      4
+    ],
+    "desbloquea": [
+      6
+    ],
+    "recompensas": {
+      "xp": 150,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "Hostage Negotiation"
+  },
+  {
+    "numero": 6,
+    "region": "Valle Kyra",
+    "capitulo": 1,
+    "descripcion": "Ajay lidera un ataque decisivo contra una fortaleza del Ejército Real.",
+    "personaje": "Sabal",
+    "tipo": "Historia",
+    "dificultad": "Difícil",
+    "duracion_min": 16,
+    "requisitos": [
+      5
+    ],
+    "desbloquea": [
+      7,
+      8
+    ],
+    "recompensas": {
+      "xp": 200,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "Incursion"
+  },
+  {
+    "numero": 7,
+    "region": "Valle Kyra",
+    "capitulo": 2,
+    "descripcion": "Misión de Balance de Poder: eligiendo a Amita, Ajay se enfrenta a un peligroso rival.",
+    "personaje": "Amita",
+    "tipo": "Historia",
+    "dificultad": "Media",
+    "duracion_min": 14,
+    "requisitos": [
+      6
+    ],
+    "desbloquea": [
+      9
+    ],
+    "recompensas": {
+      "xp": 150,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "Hunt or Be Hunted"
+  },
+  {
+    "numero": 8,
+    "region": "Valle Kyra",
+    "capitulo": 2,
+    "descripcion": "Misión de Balance de Poder: eligiendo a Sabal, Ajay defiende un templo sagrado.",
+    "personaje": "Sabal",
+    "tipo": "Historia",
+    "dificultad": "Media",
+    "duracion_min": 14,
+    "requisitos": [
+      6
+    ],
+    "desbloquea": [
+      9
+    ],
+    "recompensas": {
+      "xp": 150,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "Rebel Yell"
+  },
+  {
+    "numero": 9,
+    "region": "Valle Kyra",
+    "capitulo": 2,
+    "descripcion": "Ajay conoce a Longinus, un químico excéntrico aliado del Sendero Dorado.",
+    "personaje": "Longinus",
+    "tipo": "Historia",
+    "dificultad": "Media",
+    "duracion_min": 12,
+    "requisitos": [
+      7,
+      8
+    ],
+    "desbloquea": [
+      10
+    ],
+    "recompensas": {
+      "xp": 150,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "A Cultural Exchange"
+  },
+  {
+    "numero": 10,
+    "region": "Valle Kyra",
+    "capitulo": 2,
+    "descripcion": "Ajay es invitado nuevamente por Pagan Min, generando tensión sobre sus verdaderas intenciones.",
+    "personaje": "Pagan Min",
+    "tipo": "Historia",
+    "dificultad": "Media",
+    "duracion_min": 14,
+    "requisitos": [
+      9
+    ],
+    "desbloquea": [
+      11
+    ],
+    "recompensas": {
+      "xp": 200,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "The Mouth of Madness"
+  },
+  {
+    "numero": 11,
+    "region": "Kyrat Central",
+    "capitulo": 2,
+    "descripcion": "Ajay asalta un monasterio ocupado por el Ejército Real.",
+    "personaje": "Sabal",
+    "tipo": "Historia",
+    "dificultad": "Difícil",
+    "duracion_min": 16,
+    "requisitos": [
+      10
+    ],
+    "desbloquea": [
+      12
+    ],
+    "recompensas": {
+      "xp": 200,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "Sermon on the Mount"
+  },
+  {
+    "numero": 12,
+    "region": "Kyrat Central",
+    "capitulo": 2,
+    "descripcion": "Ajay conoce a un poderoso aliado que se une a la causa del Sendero Dorado.",
+    "personaje": "Amita",
+    "tipo": "Historia",
+    "dificultad": "Media",
+    "duracion_min": 14,
+    "requisitos": [
+      11
+    ],
+    "desbloquea": [
+      13,
+      14
+    ],
+    "recompensas": {
+      "xp": 150,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "The Protector's Arrival"
+  },
+  {
+    "numero": 13,
+    "region": "Kyrat Central",
+    "capitulo": 3,
+    "descripcion": "Misión de Balance de Poder: eligiendo a Amita, se recupera una fábrica clave.",
+    "personaje": "Amita",
+    "tipo": "Historia",
+    "dificultad": "Media",
+    "duracion_min": 14,
+    "requisitos": [
+      12
+    ],
+    "desbloquea": [
+      15
+    ],
+    "recompensas": {
+      "xp": 150,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "Reclamation"
+  },
+  {
+    "numero": 14,
+    "region": "Kyrat Central",
+    "capitulo": 3,
+    "descripcion": "Misión de Balance de Poder: eligiendo a Sabal, se destruye un campo de cultivo de opio.",
+    "personaje": "Sabal",
+    "tipo": "Historia",
+    "dificultad": "Media",
+    "duracion_min": 14,
+    "requisitos": [
+      12
+    ],
+    "desbloquea": [
+      15
+    ],
+    "recompensas": {
+      "xp": 150,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "Burn it Down"
+  },
+  {
+    "numero": 15,
+    "region": "Kyrat Central",
+    "capitulo": 3,
+    "descripcion": "Ajay investiga estatuas sagradas relacionadas con la historia de su padre.",
+    "personaje": "Bhadra",
+    "tipo": "Historia",
+    "dificultad": "Media",
+    "duracion_min": 14,
+    "requisitos": [
+      13,
+      14
+    ],
+    "desbloquea": [
+      16
+    ],
+    "recompensas": {
+      "xp": 150,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "The Sleeping Saints"
+  },
+  {
+    "numero": 16,
+    "region": "Kyrat Central",
+    "capitulo": 3,
+    "descripcion": "Ajay se adentra en territorio controlado por el cruel De Pleur.",
+    "personaje": "Paul \"De Pleur\" Harmon",
+    "tipo": "Historia",
+    "dificultad": "Difícil",
+    "duracion_min": 16,
+    "requisitos": [
+      15
+    ],
+    "desbloquea": [
+      17,
+      18
+    ],
+    "recompensas": {
+      "xp": 200,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "City of Pain"
+  },
+  {
+    "numero": 17,
+    "region": "Kyrat Central",
+    "capitulo": 3,
+    "descripcion": "Misión de Balance de Poder: eligiendo a Amita, se sabotea la producción de opio.",
+    "personaje": "Amita",
+    "tipo": "Historia",
+    "dificultad": "Media",
+    "duracion_min": 14,
+    "requisitos": [
+      16
+    ],
+    "desbloquea": [
+      19
+    ],
+    "recompensas": {
+      "xp": 150,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "Advanced Chemistry"
+  },
+  {
+    "numero": 18,
+    "region": "Kyrat Central",
+    "capitulo": 3,
+    "descripcion": "Misión de Balance de Poder: eligiendo a Sabal, se destruye un laboratorio de opio.",
+    "personaje": "Sabal",
+    "tipo": "Historia",
+    "dificultad": "Media",
+    "duracion_min": 14,
+    "requisitos": [
+      16
+    ],
+    "desbloquea": [
+      19
+    ],
+    "recompensas": {
+      "xp": 150,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "Basic Chemistry"
+  },
+  {
+    "numero": 19,
+    "region": "Kyrat Central",
+    "capitulo": 4,
+    "descripcion": "Ajay rescata al agente Willis Huntley, capturado por el Ejército Real.",
+    "personaje": "Willis Huntley",
+    "tipo": "Historia",
+    "dificultad": "Media",
+    "duracion_min": 14,
+    "requisitos": [
+      17,
+      18
+    ],
+    "desbloquea": [
+      20
+    ],
+    "recompensas": {
+      "xp": 150,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "Free Willis"
+  },
+  {
+    "numero": 20,
+    "region": "Kyrat Norte",
+    "capitulo": 4,
+    "descripcion": "Ajay se adentra en el norte de Kyrat, territorio de Yuma Lau.",
+    "personaje": "Yuma Lau",
+    "tipo": "Historia",
+    "dificultad": "Difícil",
+    "duracion_min": 16,
+    "requisitos": [
+      19
+    ],
+    "desbloquea": [
+      21
+    ],
+    "recompensas": {
+      "xp": 200,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "Kill or Be Killed"
+  },
+  {
+    "numero": 21,
+    "region": "Kyrat Norte",
+    "capitulo": 4,
+    "descripcion": "Ajay derriba un convoy aéreo del Ejército Real.",
+    "personaje": "Amita",
+    "tipo": "Historia",
+    "dificultad": "Difícil",
+    "duracion_min": 16,
+    "requisitos": [
+      20
+    ],
+    "desbloquea": [
+      22
+    ],
+    "recompensas": {
+      "xp": 200,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "Death From Above"
+  },
+  {
+    "numero": 22,
+    "region": "Kyrat Norte",
+    "capitulo": 4,
+    "descripcion": "Ajay escala una fortaleza de Yuma para sabotear sus defensas.",
+    "personaje": "Sabal",
+    "tipo": "Historia",
+    "dificultad": "Difícil",
+    "duracion_min": 16,
+    "requisitos": [
+      21
+    ],
+    "desbloquea": [
+      23
+    ],
+    "recompensas": {
+      "xp": 200,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "Don't Look Down"
+  },
+  {
+    "numero": 23,
+    "region": "Kyrat Norte",
+    "capitulo": 4,
+    "descripcion": "Ajay intercepta comunicaciones clave del Ejército Real.",
+    "personaje": "Amita",
+    "tipo": "Historia",
+    "dificultad": "Media",
+    "duracion_min": 14,
+    "requisitos": [
+      22
+    ],
+    "desbloquea": [
+      24
+    ],
+    "recompensas": {
+      "xp": 150,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "Shoot the Messenger"
+  },
+  {
+    "numero": 24,
+    "region": "Kyrat Norte",
+    "capitulo": 4,
+    "descripcion": "Ajay obtiene acceso a la región norte de Kyrat, antes bloqueada.",
+    "personaje": "Sabal",
+    "tipo": "Historia",
+    "dificultad": "Media",
+    "duracion_min": 14,
+    "requisitos": [
+      23
+    ],
+    "desbloquea": [
+      25
+    ],
+    "recompensas": {
+      "xp": 150,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "A Key to The North"
+  },
+  {
+    "numero": 25,
+    "region": "Kyrat Norte",
+    "capitulo": 4,
+    "descripcion": "Ajay descubre secretos sobre el pasado de su padre, Mohan Ghale.",
+    "personaje": "Bhadra",
+    "tipo": "Historia",
+    "dificultad": "Media",
+    "duracion_min": 14,
+    "requisitos": [
+      24
+    ],
+    "desbloquea": [
+      26
+    ],
+    "recompensas": {
+      "xp": 150,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "Truth and Justice"
+  },
+  {
+    "numero": 26,
+    "region": "Kyrat Norte",
+    "capitulo": 4,
+    "descripcion": "Ajay se venga de Yuma Lau tras un ataque devastador del Ejército Real.",
+    "personaje": "Yuma Lau",
+    "tipo": "Historia",
+    "dificultad": "Difícil",
+    "duracion_min": 16,
+    "requisitos": [
+      25
+    ],
+    "desbloquea": [
+      27,
+      28
+    ],
+    "recompensas": {
+      "xp": 200,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "Payback"
+  },
+  {
+    "numero": 27,
+    "region": "Kyrat Norte",
+    "capitulo": 5,
+    "descripcion": "Misión de Balance de Poder: eligiendo a Amita, se enfrenta el control de Sabal sobre el Sendero Dorado.",
+    "personaje": "Amita",
+    "tipo": "Historia",
+    "dificultad": "Media",
+    "duracion_min": 14,
+    "requisitos": [
+      26
+    ],
+    "desbloquea": [
+      29
+    ],
+    "recompensas": {
+      "xp": 150,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "Culture Wars"
+  },
+  {
+    "numero": 28,
+    "region": "Kyrat Norte",
+    "capitulo": 5,
+    "descripcion": "Misión de Balance de Poder: eligiendo a Sabal, se enfrenta el control de Amita sobre el Sendero Dorado.",
+    "personaje": "Sabal",
+    "tipo": "Historia",
+    "dificultad": "Media",
+    "duracion_min": 14,
+    "requisitos": [
+      26
+    ],
+    "desbloquea": [
+      29
+    ],
+    "recompensas": {
+      "xp": 150,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "Cease and Desist"
+  },
+  {
+    "numero": 29,
+    "region": "Kyrat Norte",
+    "capitulo": 5,
+    "descripcion": "Ajay se adentra en territorio de Yuma para un golpe decisivo.",
+    "personaje": "Yuma Lau",
+    "tipo": "Historia",
+    "dificultad": "Difícil",
+    "duracion_min": 18,
+    "requisitos": [
+      27,
+      28
+    ],
+    "desbloquea": [
+      30
+    ],
+    "recompensas": {
+      "xp": 250,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "The Valley of Death"
+  },
+  {
+    "numero": 30,
+    "region": "Kyrat Norte",
+    "capitulo": 5,
+    "descripcion": "Ajay defiende una posición clave del Sendero Dorado bajo fuego intenso.",
+    "personaje": "Amita",
+    "tipo": "Historia",
+    "dificultad": "Difícil",
+    "duracion_min": 16,
+    "requisitos": [
+      29
+    ],
+    "desbloquea": [
+      31
+    ],
+    "recompensas": {
+      "xp": 200,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "Take Cover!"
+  },
+  {
+    "numero": 31,
+    "region": "Kyrat Norte",
+    "capitulo": 5,
+    "descripcion": "Ajay se enfrenta directamente a Yuma Lau.",
+    "personaje": "Yuma Lau",
+    "tipo": "Historia",
+    "dificultad": "Difícil",
+    "duracion_min": 18,
+    "requisitos": [
+      30
+    ],
+    "desbloquea": [
+      32
+    ],
+    "recompensas": {
+      "xp": 250,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "To Reap What You Sow"
+  },
+  {
+    "numero": 32,
+    "region": "Kyrat Norte",
+    "capitulo": 5,
+    "descripcion": "Ajay honra la memoria de su madre cumpliendo su última voluntad.",
+    "personaje": "Bhadra",
+    "tipo": "Historia",
+    "dificultad": "Media",
+    "duracion_min": 14,
+    "requisitos": [
+      31
+    ],
+    "desbloquea": [
+      33
+    ],
+    "recompensas": {
+      "xp": 200,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "Ashes to Ashes"
+  },
+  {
+    "numero": 33,
+    "region": "Palacio de Pagan Min",
+    "capitulo": 5,
+    "descripcion": "Ajay regresa al palacio de Pagan Min para el enfrentamiento final.",
+    "personaje": "Pagan Min",
+    "tipo": "Historia",
+    "dificultad": "Difícil",
+    "duracion_min": 20,
+    "requisitos": [
+      32
+    ],
+    "desbloquea": [],
+    "recompensas": {
+      "xp": 500,
+      "dinero": 0,
+      "armas": [],
+      "habilidades": []
+    },
+    "nombre": "Confront Pagan"
+  }
+]

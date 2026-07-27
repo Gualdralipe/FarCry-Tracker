@@ -1,0 +1,7 @@
+[
+  {"id":"technical","nombre":"Technical (camioneta artillada)","categoria":"Terrestre","descripcion":"Camioneta con ametralladora montada, usada por piratas y privateers.","ubicacion":"Carreteras y puestos de todo el archipiélago."},
+  {"id":"jeep-isla","nombre":"Jeep todoterreno","categoria":"Terrestre","descripcion":"Vehículo todoterreno ligero, ideal para desplazarse por la jungla.","ubicacion":"Disponible en carreteras y campamentos."},
+  {"id":"planeador","nombre":"Ala delta (Hang glider)","categoria":"Aéreo","descripcion":"Permite planear desde puntos elevados para explorar el mapa.","ubicacion":"Puntos de lanzamiento marcados en zonas altas."},
+  {"id":"dinghy","nombre":"Bote Dinghy","categoria":"Acuático","descripcion":"Pequeña embarcación a motor para moverse entre las islas.","ubicacion":"Muelles y playas de ambas islas."},
+  {"id":"lancha-rapida","nombre":"Lancha rápida","categoria":"Acuático","descripcion":"Embarcación veloz usada para persecuciones y transporte rápido.","ubicacion":"Puertos principales."}
+]
